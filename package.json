@@ -28,7 +28,7 @@
   "homepage": "https://github.com/morozgrafix/p5js_boilerplate#readme",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.11.0",
+    "eslint": "^10.16.0",
     "eslint-config-p5js": "^1.1.0",
     "eslint-plugin-json": "^5.0.0",
     "globals": "^17.0.0"
